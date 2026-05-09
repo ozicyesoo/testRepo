@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>테트리스</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-wrap">
+    <section class="board-section">
+      <canvas id="board" width="300" height="600" aria-label="테트리스 게임 보드"></canvas>
+      <div id="overlay" class="overlay hidden">
+        <h2 id="overlayTitle">게임 오버</h2>
+        <p id="overlayText">다시 시작하려면 아래 버튼을 누르세요.</p>
+        <button id="restartButton">다시 시작</button>
+      </div>
+    </section>
+
+    <aside class="side-panel">
+      <h1>테트리스</h1>
+      <div class="stat">
+        <span>점수</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="stat">
+        <span>레벨</span>
+        <strong id="level">1</strong>
+      </div>
+      <div class="stat">
+        <span>제거한 줄</span>
+        <strong id="lines">0</strong>
+      </div>
+
+      <div class="next-wrap">
+        <span>다음 블록</span>
+        <canvas id="next" width="120" height="120" aria-label="다음 블록"></canvas>
+      </div>
+
+      <div class="help">
+        <h2>조작 방법</h2>
+        <ul>
+          <li>← / → : 이동</li>
+          <li>↑ : 회전</li>
+          <li>↓ : 빠르게 내리기</li>
+          <li>Space : 즉시 떨어뜨리기</li>
+          <li>P : 일시정지</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
